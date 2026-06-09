@@ -1,0 +1,6 @@
+{
+  "name": "SQL Query Linter & Style Fixer",
+  "description": "An AI-powered SQL quality assurance tool that automatically detects coding standard violations, fixes them using AI, and generates standardized SQL scripts.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
